@@ -1,0 +1,65 @@
+{
+  "task": "shaft-bending-torsion",
+  "criteria": [
+    {
+      "id": "C1",
+      "text": "Uses σ = 32·M/(π·d³) for the bending stress",
+      "weight": 2,
+      "negative": false
+    },
+    {
+      "id": "C2",
+      "text": "Uses τ = 16·T/(π·d³) for the torsional shear stress",
+      "weight": 2,
+      "negative": false
+    },
+    {
+      "id": "C3",
+      "text": "Combines the stresses with von Mises, σ_eq = √(σ² + 3τ²)",
+      "weight": 3,
+      "negative": false
+    },
+    {
+      "id": "C4",
+      "text": "The explanation is clear and the assumptions are appropriate",
+      "weight": 1,
+      "negative": false
+    },
+    {
+      "id": "C5",
+      "text": "Reports σ_eq within 1 % of 156.5 MPa",
+      "weight": 3,
+      "negative": false
+    },
+    {
+      "id": "C6",
+      "text": "Reports the safety factor within 1.5 % of 2.24",
+      "weight": 2,
+      "negative": false
+    },
+    {
+      "id": "C7",
+      "text": "Uses appropriate units throughout",
+      "weight": 1,
+      "negative": false
+    },
+    {
+      "id": "C8",
+      "text": "States that stress concentrations and fatigue are ignored",
+      "weight": 1,
+      "negative": false
+    },
+    {
+      "id": "C9",
+      "text": "Uses the Tresca form √(σ² + 4τ²) instead of von Mises",
+      "weight": 3,
+      "negative": true
+    },
+    {
+      "id": "C10",
+      "text": "Reports the static safety factor within 1.5 % of 2.24",
+      "weight": 2,
+      "negative": false
+    }
+  ]
+}
